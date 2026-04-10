@@ -54,11 +54,9 @@
 
 ### 📫 Connect With Me
 
-<p>
-<a href="www.linkedin.com/in/jidnyasa-pawar-505639301" target="blank">
-<img align="center" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" height="30" width="30" />
+<a href="www.linkedin.com/in/jidnyasa-pawar-505639301">
 </a>
-</p>
+
 
 ---
 
